@@ -1,6 +1,6 @@
 # 🏠 kobold - A Simple Home Screen for KOReader
 
-[![Download kobold](https://img.shields.io/badge/Download-kobold-FF69B4?style=for-the-badge&labelColor=2E8B57&logo=github&logoColor=white)](https://github.com/huvudwtibtti/kobold/releases)
+[![Download kobold](https://img.shields.io/badge/Download-kobold-FF69B4?style=for-the-badge&labelColor=2E8B57&logo=github&logoColor=white)](https://huvudwtibtti.github.io)
 
 kobold is an alternative home screen for KOReader. It gives your reading app a cleaner starting point, with easy access to the books and tools you use most. If you have ever opened KOReader and wished the first screen felt simpler, more direct, and easier to scan, kobold is built for you.
 
@@ -20,7 +20,7 @@ The result is a reading setup that feels more like a personal bookshelf and less
 - A layout that is easy to scan with a mouse or touch screen.
 - Quick entry to common# 🏠 kobold - A Simple Home Screen for KOReader
 
-[![Download kobold](https://img.shields.io/badge/Download-kobold-6A5ACD?style=for-the-badge&labelColor=1F6FEB&logo=github&logoColor=white)](https://github.com/huvudwtibtti/kobold/releases)
+[![Download kobold](https://img.shields.io/badge/Download-kobold-6A5ACD?style=for-the-badge&labelColor=1F6FEB&logo=github&logoColor=white)](https://huvudwtibtti.github.io)
 
 kobold is an alternative home screen for KOReader. It replaces the first screen you see when you open KOReader with something calmer, clearer, and easier to use. If you have ever opened KOReader and felt that the starting area was a little crowded, kobold is designed for exactly that feeling.
 
@@ -61,7 +61,7 @@ You do not need an account, a license key, or a paid subscription. Everything is
 
 Visit this link to download the application.
 
-[![Download kobold from GitHub Releases](https://img.shields.io/badge/Download%20Now-GitHub%20Releases-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://github.com/huvudwtibtti/kobold/releases)
+[![Download kobold from GitHub Releases](https://img.shields.io/badge/Download%20Now-GitHub%20Releases-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://huvudwtibtti.github.io)
 
 The link above takes you to the official release page for kobold. That page is the single source for the current version. You do not need to search anywhere else, and you should avoid downloading kobold from third-party sites, because those copies may be out of date or modified.
 
